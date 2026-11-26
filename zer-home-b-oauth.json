@@ -1,0 +1,15 @@
+{
+  "client_id": "https://kleel-min-boop.github.io/zer-home-oauth-metadata/zer-home-b-oauth.json",
+  "client_name": "Zer Home B",
+  "redirect_uris": [
+    "http://127.0.0.1:18473/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
